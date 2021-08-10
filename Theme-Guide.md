@@ -4,7 +4,7 @@ CourseUp enforces theme and style guidelines to make sure we have consistency ac
 **Please make sure you familiarize yourself with these guidelines when developing any user-facing components 😊**
 
 ### Color Scheme
-Our component library, [Chakra UI](https://chakra-ui.com/), offers the use of the prop `colorScheme` on all its components (i.e. [Button](https://chakra-ui.com/)). When using a Chakra component, please use the `colorScheme` prop over `bgColor`, `color`, etc. as using it will automatically incorporate palate switching between light and dark mode, so we do not have to worry about it.
+The component library we use, [Chakra UI](https://chakra-ui.com/), offers the use of the prop `colorScheme` on all its components (i.e. [Button](https://chakra-ui.com/)). When using a Chakra component, please use the `colorScheme` prop over `bgColor`, `color`, etc. as using it will automatically incorporate palate switching between light and dark mode, so we do not have to worry about it.
 
 ```jsx
 ❌<Button bgColor="red" color="white" />  ✔️<Button colorScheme="red" />
