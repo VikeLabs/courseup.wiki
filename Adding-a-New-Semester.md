@@ -28,6 +28,11 @@ So, for example, the spring 2023 semester would be `202301`. This step is where 
 
 ![image](https://user-images.githubusercontent.com/53020925/222978740-43385703-44aa-4f49-9c09-2f323f171e8e.png)
 
+## Part 2: Publish Course Scraper
+## Part 3: Seed the DB
+## Part 4: Update the UI
+### Update the term selector
+### Update the banner
  
 
 
